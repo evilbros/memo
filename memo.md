@@ -66,6 +66,18 @@ sudo apt update
 sudo apt install docker-ce docker-compose-plugin
 ```
 
+# install playwright
+```
+先 npm install -g playwright
+
+然后找到文件 node/lib/node_modules/playwright/node_modules/playwright-core/lib/coreBundle.js
+function cftUrl(suffix) 中的 mirrors 改成 https://registry.npmmirror.com/-/binary/playwright
+PLAYWRIGHT_CDN_MIRRORS 列表第一个元素插入: https://registry.npmmirror.com/-/binary/playwright
+
+再 playwright install chromium-headless-shell
+linux 可能要补 playwright install-deps
+```
+
 # podman notes
 
 * enable podman-restart.service
