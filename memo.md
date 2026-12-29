@@ -74,7 +74,7 @@ sudo sed -i '/mirrors: \[/a\ "https://registry.npmmirror.com/-/binary/playwright
 sudo sed -i '/PLAYWRIGHT_CDN_MIRRORS = \[/a\ "https://registry.npmmirror.com/-/binary/playwright",' \
     /usr/local/node/lib/node_modules/playwright/node_modules/playwright-core/lib/coreBundle.js
 sudo env PATH="$PATH" playwright install-deps
-playwright install chromium-headless-shell
+playwright install chromium
 ```
 
 # podman notes
